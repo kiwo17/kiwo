@@ -665,7 +665,7 @@
         "uuid": "2616fb02-fd15-433c-9038-d1b3336e2a12"
       }
     ],
-    "used_designators": "#PWR1-6,J1-2,SW1-2,U1-2,U1 PCM5102A1",
+    "used_designators": "#PWR1-12,J1-2,SW1-2,U1-2,U1 PCM5102A1",
     "variants": []
   },
   "sheets": [

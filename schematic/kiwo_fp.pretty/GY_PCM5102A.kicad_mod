@@ -3,12 +3,36 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
+	(property "Reference" "U"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d6bb0d67-5ba5-4a23-83a3-f281caac021a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "PCM5102A"
+		(at 0 3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "09c82553-bb12-43f3-b3ad-0d0c5a959fc4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0467197c-6adb-41be-b1d6-86bdb664f6ee")
+		(uuid "ea37f033-9060-453f-bf44-c6b462b16e91")
 		(effects
 			(font
 				(size 1 1)
@@ -21,31 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ca8b5d93-00fc-482a-80e1-af374e1327b3")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Reference" "U"
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "00c4fe04-0400-4135-8563-3a2f2ae53b3b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-		)
-	)
-	(property "Value" "PCM5102A"
-		(at 0 3 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "f80e527e-5e28-49e9-b546-0d77bd3f35ea")
+		(uuid "88cd44c9-7bd9-4268-99e3-facdf4733014")
 		(effects
 			(font
 				(size 1 1)

@@ -2,7 +2,7 @@
 kiwo is a small portable MP3 player.
 It can also be used as a very cool looking keychain!
 
-[Image coming sooooooooooooooooooooooooooooooooooooooooooooon]
+[Image of the finished product coming sooooooooooooooooooooooooooooooooooooooooooooon]
 
 Insert you favorite songs into micro SD card, plug it in the kiwo player, click play and enjoy!
 
@@ -42,20 +42,20 @@ Right after I started the wiring but then the first problems popped up.
 
 ### Front Cu layer
 
-![PCB](images/PCB.png)
+![PCB](images/front_r.png)
 
 ### Back Cu layer
 
-![back]()
+![back](images/back_r.png)
 
 
 ### Currently working on ... 
 
-- routing
+- firmware
 
 ### Next steps ...
 
-- Firmware
+- assemble
 
 ## Do it yourself!
 
@@ -67,3 +67,11 @@ It will be available as soon as possible...
 ## BOM
 
 
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+|---|---:|---|---:|---:|---|
+| Micro SD Module | 1 | AliExpress | $0.95 | $0.95 | [Link](https://de.aliexpress.com/item/1005006283267816.html) |
+| PCM5012A | 1 | AliExpress | $2.97 | $2.97 | [Link](https://de.aliexpress.com/item/1005006323878361.html) |
+| ESP32-S3-DevKit | 1 | AliExpress | $13.37 | $13.37 | [Link](https://de.aliexpress.com/item/1005009178913283.html) |
+| PCB | 1 | JLCPCB | $5.20 | $5.20 | [Link](https://www.jlcpcb.com) |
+| Estimated total shipping | 1 | - | - | $23.52 | - |
+## Total: $46.01

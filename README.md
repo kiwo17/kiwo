@@ -72,6 +72,9 @@ It will be available as soon as possible...
 | Micro SD Module | 1 | AliExpress | $0.95 | $0.95 | [Link](https://de.aliexpress.com/item/1005006283267816.html) |
 | PCM5012A | 1 | AliExpress | $2.97 | $2.97 | [Link](https://de.aliexpress.com/item/1005006323878361.html) |
 | ESP32-S3-DevKit | 1 | AliExpress | $13.37 | $13.37 | [Link](https://de.aliexpress.com/item/1005009178913283.html) |
+| OLED 0.96 zoll | 1 | Aliexpress | ~$2 | ~$2 | [Link](https://de.aliexpress.com/item/1005009170035050.html) |
+| Key Caps (Encoders) | 2 | Aliexpres | $1.84 | $1.84 | [Link](https://de.aliexpress.com/item/4000326517211.html) |
+| EC11 | 2 | aliexpress | $3.31 | $3.31 | [Link](https://de.aliexpress.com/item/4000326517211.html) |
 | PCB | 1 | JLCPCB | $5.20 | $5.20 | [Link](https://www.jlcpcb.com) |
 | Estimated total shipping | 1 | - | - | $23.52 | - |
-## Total: $46.01
+## Total: $48.16
